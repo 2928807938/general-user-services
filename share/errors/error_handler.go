@@ -3,7 +3,7 @@ package errors
 import (
 	"context"
 	"errors"
-	"general-user-services/share/types"
+	"general-user-services.com/share/types"
 	"net/http"
 
 	"github.com/cloudwego/hertz/pkg/app"

@@ -6,7 +6,7 @@ import (
 
 	"gorm.io/gorm"
 
-	"general-user-services/share/repository"
+	"general-user-services.com/share/repository"
 )
 
 // 事务上下文键

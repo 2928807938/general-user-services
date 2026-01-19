@@ -6,7 +6,7 @@ import (
 
 	"gorm.io/gorm"
 
-	"general-user-services/share/repository"
+	"general-user-services.com/share/repository"
 )
 
 // QueryableGormRepository 可查询的 GORM 仓储实现

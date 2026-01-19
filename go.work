@@ -1,8 +1,8 @@
 go 1.24.11
 
 use (
-	./bom
-	./share
 	./api
+	./bom
 	./cmd/api
+	./share
 )

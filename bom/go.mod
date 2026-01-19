@@ -1,4 +1,4 @@
-module general-user-services/bom
+module general-user-services.com/bom
 
 go 1.24.11
 
